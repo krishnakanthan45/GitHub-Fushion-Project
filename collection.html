@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K FASHION</title>
+
+    <!--GOOGLE FONT-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <!--MY CSS-->
+    <link rel="stylesheet" href="index.css">
+    <script src="INDEX.JS" defer></script>
+    <script src="collection.js" defer></script>
+
+    <!--Font Awesome Icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!--Navbar-->
+    <nav class="navbar">
+        <h1 style="font-style:oblique;" >𝒦𝑅 𝐹𝒰𝒮𝐼❁𝒩</h1>
+
+        <div class="navbar-links">
+            <p class="navbar-link"><a href="INDEX.HTML">Home</a></p>
+            <p class="navbar-link"><a href="collection.html">Collection</a></p>
+            <p class="navbar-link"><a href="contact.html">Contact</a></p>
+        </div>
+
+        <div class="navbar-menu-toggle" onclick="showNavbar()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!---side navbar-->
+    <div class="side-navbar">
+        <p style="text-align: right;" onclick="closeNavbar()">
+            <i class="fa-solid fa-xmark"></i>
+        </p>
+        <div class="side-navbar-links">
+             <p class="side-navbar-link"><a href="INDEX.HTML">Home</a></p>
+            <p class="side-navbar-link"><a href="collection.html">Collection</a></p>
+            <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+        </div>
+      
+    </div>
+
+    <!--product-->
+    <div class="product-section">
+        <form class="product-search">
+            <input type="text" id="search" placeholder="Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </form>
+
+        <div class="products" id="products">
+
+            <div class="products-box">
+                <img src="data:image/webp;base64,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">
+                <p>White Shirt</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://th.bing.com/th/id/OIP.SycwpxOOtilNDXKBiiwlsQHaJd?w=184&h=235&c=7&r=0&o=7&pid=1.7&rm=3">
+                <p>Black Shirt</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://th.bing.com/th/id/OIP.waipVO3AX2ndmcwFUhe7DgAAAA?w=184&h=245&c=7&r=0&o=7&pid=1.7&rm=3">
+                <p>Pink Shirt</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://th.bing.com/th/id/OIP.OBmpzxma89ZlR4U7zu0O5wHaJQ?w=184&h=230&c=7&r=0&o=7&pid=1.7&rm=3">
+                <p>Maroon Shirt</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://th.bing.com/th/id/OIP.3fdvWVuDlAXNUaISihtaAwHaJc?w=184&h=235&c=7&r=0&o=7&pid=1.7&rm=3">
+                <p>Cheque Shirt</p>
+            </div>
+
+            <div class="products-box">
+                <img src="https://th.bing.com/th/id/OIP.Q38PKoHhDbwBnh4dEfzdOQHaJ4?w=184&h=245&c=7&r=0&o=5&pid=1.7">
+                <p>Grey Shirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://th.bing.com/th/id/OIP.txJbtej7QRJ8ZjESww4y-wHaI4?w=184&h=221&c=7&r=0&o=5&pid=1.7">
+                <p>Black Pant</p>
+            </div>
+            <div class="products-box">
+                <img src="https://th.bing.com/th/id/OIP.h6Jhl3Va6LZ20nV5STA4IQHaJQ?w=184&h=230&c=7&r=0&o=5&pid=1.7">
+                <p>Baggy Cargo</p>
+            </div>
+            <div class="products-box">
+                <img src="https://th.bing.com/th/id/OIP.oDgcQIVTgK8WkZGuW7kC0gHaHa?w=199&h=199&c=7&r=0&o=7&pid=1.7&rm=3">
+                <p>Mens Jacket</p>
+            </div>
+            <div class="products-box">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.1FCJatu6FDR2NX698wj95AHaI5?pid=ImgDet&w=191&h=229&c=7&o=7&rm=3">
+                <p>Green shirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://th.bing.com/th/id/OIP.jdOuAIgbjiAizjn4kn5ARgHaJl?w=184&h=239&c=7&r=0&o=5&pid=1.7">
+                <p>Blue Shirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.Kp_gXfFuRZHHigVBTPpl6wHaI7?pid=ImgDet&w=191&h=229&c=7&o=7&rm=3">
+                <p>Blue Shirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/b/4/b400a3d904072_1.jpg?rnd=20200526195200&tr=w-256">
+                <p>Formal Shirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/7/4/74eb20cBUL24SP2BLBR_1.jpg?rnd=20200526195200&tr=w-256">
+                <p>Polo TShirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/5/b/5b6a07b7007187901_2.jpg?tr=w-256">
+                <p>Grey Cotton Pant</p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/8/2/8264f1fTBH-THEO-RD_1.jpg?rnd=20200526195200&tr=w-256">
+                <p>Checked Red Shirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/a/3/a306fee68709302_1.jpg?rnd=20200526195200&tr=w-256">
+                <p>White Tshirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/d/9/d9bf47dS60709601_2.jpg?tr=w-256">
+                <p>Puma Black Tshirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/9/0/907ab28915451_3.jpg?tr=w-256">
+                <p>Black Checks Casual Shirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/d/d/dd22250NLSOSB008_1.jpg?rnd=20200526195200&tr=w-256">
+                <p>Blue Linen Shirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/d/7/d7b2c86NLSOGN002A_1.jpg?rnd=20200526195200&tr=w-256">
+                <p>Moss Green Shirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/9/9/9904457SUBFS011Blue_1.jpg?rnd=20200526195200&tr=w-256">
+                <p> Dark Blue Shirt</p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/4/a/4ab0606SS25CSMOVSRT7899_1.jpg?rnd=20200526195200&tr=w-256">
+                <p>Brown Shirt </p>
+            </div>
+            <div class="products-box">
+                <img src="https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/2/5/2586c9c901447501_1.jpg?rnd=20200526195200&tr=w-256">
+                <p>Black OverSized Shirt </p>
+            </div>
+          
+
+        </div>
+    </div>
+
+
+
+<!--footer-->
+<div class="footer">
+    <div class="footer-container">
+          <div class="footer-box-1">
+            <h2 class="headingText" style="font-style: italic;">𝒦𝑅 𝐹𝒰𝒮𝐼O𝒩</h2>
+            <p>We see fashion being described everywhere – from blogs to magazines to social media posts to shopping sites   Exclusive Discounts And Update And More</p>
+            <div class="footer-icon-container">
+                <i class="fa-brands fa-instagram" style="color: #ffff;"></i>
+                <i class="fa-brands fa-twitter"   style="color: #ffff;"></i>
+                <i class="fa-brands fa-facebook"  style="color: #ffff;"></i>
+
+            </div>
+        </div>
+    </div>
+
+    <p>@ 2025 Kr Fusion.com</p>
+
+</div>
+
+
+
+
+</body>
+
+</html>
